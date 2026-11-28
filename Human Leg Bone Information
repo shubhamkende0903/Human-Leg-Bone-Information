@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main()
+{
+    printf("HUMAN LEG BONES\n");
+
+    printf("1. Femur\n");
+    printf("2. Patella\n");
+    printf("3. Tibia\n");
+    printf("4. Fibula\n");
+    printf("5. Tarsals\n");
+    printf("6. Metatarsals\n");
+    printf("7. Phalanges\n");
+
+    return 0;
+}
